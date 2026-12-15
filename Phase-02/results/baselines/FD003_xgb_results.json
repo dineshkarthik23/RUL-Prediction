@@ -1,0 +1,6 @@
+{
+  "model": "XGBoost",
+  "dataset": "FD003",
+  "best_lr": 0.05,
+  "val_rmse": 13.971951862312347
+}

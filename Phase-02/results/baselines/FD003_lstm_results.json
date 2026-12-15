@@ -1,0 +1,9 @@
+{
+  "model": "LSTM",
+  "dataset": "FD003",
+  "best_hparams": {
+    "hidden_size": 128,
+    "dropout": 0.3
+  },
+  "val_rmse": 13.021040102524932
+}

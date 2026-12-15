@@ -1,0 +1,8 @@
+{
+  "model": "Transformer",
+  "dataset": "FD003",
+  "best_hparams": {
+    "n_encoder_layers": 2
+  },
+  "val_rmse": 12.147180149964976
+}

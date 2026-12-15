@@ -1,0 +1,13 @@
+﻿__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.DS_Store
+Thumbs.db
+
+Phase-01/processed/*.npy
+Phase-02/processed_split/*.npy
+
+Phase-02/models/baselines/*.pkl

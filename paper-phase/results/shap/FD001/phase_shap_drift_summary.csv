@@ -1,0 +1,4 @@
+Dataset,Transition,Mean_Absolute_Importance_Change,Mean_Absolute_Rank_Change
+FD001,Healthy_to_Degrading,0.017904317542980403,0.8571428571428571
+FD001,Degrading_to_Critical,0.15188601461567286,0.7142857142857143
+FD001,Healthy_to_Critical,0.16660154823180204,0.7142857142857143

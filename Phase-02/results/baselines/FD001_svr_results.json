@@ -1,0 +1,8 @@
+{
+  "model": "SVR",
+  "dataset": "FD001",
+  "best_params": {
+    "svr__C": 10
+  },
+  "val_rmse": 13.919179746581523
+}

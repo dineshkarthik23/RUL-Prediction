@@ -1,0 +1,30 @@
+{
+  "dataset": "FD001",
+  "checkpoint": "F:\\Proj\\paper-phase\\results\\model\\best_FD001.pt",
+  "checkpoint_config": {
+    "dataset": "FD001",
+    "hidden_size": 128,
+    "num_layers": 2,
+    "fc_size": 64,
+    "attn_size": 64,
+    "dropout": 0.3,
+    "alpha": 1.5
+  },
+  "best_validation_loss": 217.64509300775893,
+  "model_output": "scalar RUL prediction",
+  "input_shape": [
+    30,
+    14
+  ],
+  "background_size": 200,
+  "shap_shape": [
+    100,
+    30,
+    14
+  ],
+  "lifecycle_phases": {
+    "Healthy": "RUL > 80",
+    "Degrading": "30 <= RUL <= 80",
+    "Critical": "RUL < 30"
+  }
+}

@@ -1,0 +1,3 @@
+Dataset,Alpha,Target_Coverage,q_hat,PICP,MPIW,q_hat_one_sided,One_Sided_Coverage,n_cal,n_test
+FD001,0.1,0.9,27.6077,0.92,55.2155,14.864,0.91,2710,100
+FD003,0.1,0.9,25.5024,0.9,51.0047,9.1118,0.88,2975,100

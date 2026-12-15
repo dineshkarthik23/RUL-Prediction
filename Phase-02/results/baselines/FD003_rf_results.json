@@ -1,0 +1,9 @@
+{
+  "model": "RandomForest",
+  "dataset": "FD003",
+  "best_params": {
+    "max_depth": 20,
+    "n_estimators": 500
+  },
+  "val_rmse": 15.872098462278451
+}
