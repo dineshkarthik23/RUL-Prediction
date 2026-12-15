@@ -1,0 +1,46 @@
+{
+  "seed": 42,
+  "dataset_seeds": {
+    "FD001": 42,
+    "FD003": 42
+  },
+  "bootstrap_replicates": 2000,
+  "confidence_level": 0.95,
+  "resampling_unit": "official test engine",
+  "engines_per_replicate": 100,
+  "paired_across_configurations": true,
+  "datasets": [
+    "FD001",
+    "FD003"
+  ],
+  "configurations": [
+    "top14_baseline",
+    "top5",
+    "top7",
+    "top10",
+    "top12"
+  ],
+  "prediction_sources": {
+    "FD001": {
+      "top14_baseline": "FD001_top14_baseline_seed42_predictions.csv",
+      "top5": "FD001_top5_seed42_predictions.csv",
+      "top7": "FD001_top7_seed42_predictions.csv",
+      "top10": "FD001_top10_seed42_predictions.csv",
+      "top12": "FD001_top12_seed42_predictions.csv"
+    },
+    "FD003": {
+      "top14_baseline": "FD003_top14_baseline_seed42_predictions.csv",
+      "top5": "FD003_top5_seed42_predictions.csv",
+      "top7": "FD003_top7_seed42_predictions.csv",
+      "top10": "FD003_top10_seed42_predictions.csv",
+      "top12": "FD003_top12_seed42_predictions.csv"
+    }
+  },
+  "metric_definitions": {
+    "RMSE": "sqrt(mean((prediction - actual)^2)) over sampled engines",
+    "MAE": "mean(abs(prediction - actual)) over sampled engines",
+    "NASA_Score": "sum of per-engine asymmetric exponential penalties; under scale 13, over scale 10"
+  },
+  "test_set_reuse_disclosure": "The official test set was previously used for exploratory sensor-configuration comparisons. These bootstrap intervals quantify uncertainty on the same evaluation set and do not constitute independent holdout evidence.",
+  "calibration_or_validation_used": false
+}
