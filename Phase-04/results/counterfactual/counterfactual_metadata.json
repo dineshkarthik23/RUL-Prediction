@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "datasets": [
+    "FD001",
+    "FD003"
+  ],
+  "source_split": "Phase-04 corrected validation windows; calibration and official test data not loaded",
+  "stages": {
+    "Healthy": "RUL > 80",
+    "Degrading": "30 <= RUL <= 80",
+    "Critical": "RUL < 30"
+  },
+  "perturbation": "Per-sensor trajectory shift to stage-specific training q10/q90, clipped to training q05/q95; low/high; top-three simultaneous scenario",
+  "interpretation": "Observed prediction/SHAP response association only; no causal claim"
+}
